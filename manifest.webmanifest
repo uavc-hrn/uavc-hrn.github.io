@@ -1,0 +1,21 @@
+{
+  "name": "Ficha de pré-regulação de AVC — HRN",
+  "short_name": "Pré-regulação AVC",
+  "description": "Ficha de pré-regulação de AVC da Unidade de AVC do Hospital Regional Norte (Sobral/CE). Autor: Dr. Espártaco Moraes Lima Ribeiro.",
+  "id": "./",
+  "start_url": "./?origem=app",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#057d6e",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "categories": ["medical", "health"],
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

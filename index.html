@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<!-- Ficha de pré-regulação de AVC — Hospital Regional Norte (HRN), Sobral/CE
+ Idealizador e autor: Dr. Espártaco Moraes Lima Ribeiro — Médico Neurologista, CRM-CE 10838, RQE 10592
+ Coordenador médico da Unidade de AVC do Hospital Regional Norte
+ Desenvolvido com apoio de inteligência artificial (Claude, Anthropic).
+ © 2026 Espártaco Moraes Lima Ribeiro. Todos os direitos reservados. Proibida a reprodução, adaptação ou
+ distribuição, total ou parcial, sem autorização prévia e por escrito do autor (Leis nº 9.610/1998 e nº 9.609/1998).
+ Versão: PRE-REG-AVC-HRN 3.0 -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#057d6e">
+<meta name="description" content="Ficha de pré-regulação de AVC da Unidade de AVC do Hospital Regional Norte (Sobral/CE).">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pré-regulação AVC">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+<title>Ficha de pré-regulação de AVC — HRN</title>
+<meta name="author" content="Dr. Espártaco Moraes Lima Ribeiro, CRM-CE 10838, RQE 10592">
+<meta name="copyright" content="© 2026 Espártaco Moraes Lima Ribeiro. Todos os direitos reservados.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* Ficha de pré-regulação de AVC — Hospital Regional Norte (HRN), Sobral/CE
+    Idealizador e autor: Dr. Espártaco Moraes Lima Ribeiro — Médico Neurologista, CRM-CE 10838, RQE 10592
+    Coordenador médico da Unidade de AVC do Hospital Regional Norte
+    Desenvolvido com apoio de inteligência artificial (Claude, Anthropic).
+    © 2026 Espártaco Moraes Lima Ribeiro. Todos os direitos reservados. Proibida a reprodução, adaptação ou
+    distribuição, total ou parcial, sem autorização prévia e por escrito do autor (Leis nº 9.610/1998 e nº 9.609/1998).
+    Versão: PRE-REG-AVC-HRN 3.0 */
+:root{color-scheme:light;--bg:#ffffff;--ink:#27363d;--mut:#6b7b82;--rule:#dbe7e6;--soft:#f2f8f8;
+ --teal:#23a1a0;--tealdk:#057d6e;--tealbg:#e3f3f2;--tealtxt:#05584e;--acc:#c8323f;--accbg:#fdecee;--org:#e77202;--orgbg:#fff3e6;--ok:#057d6e;--okbg:#e3f3f2}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;background:#fff}
+body{margin:0;background:transparent;color:var(--ink);font:16px/1.5 "Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;position:relative;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url(data:image/png;base64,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) no-repeat center 55%/min(62vw,480px) auto;opacity:.06}
+h1,h2,.au .an{font-family:Montserrat,"Atkinson Hyperlegible",system-ui,sans-serif}
+header{background:#fff;border-top:6px solid var(--teal);border-bottom:1px solid var(--rule);padding:16px}
+header .in,main,footer .in{max-width:880px;margin:0 auto}
+header .in{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+header img{height:60px;width:auto;flex:none}
+header .ht{flex:1 1 300px}
+header p.eb{margin:0 0 4px;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--org);font-weight:700}
+header h1{margin:0;font-size:clamp(22px,3.6vw,30px);line-height:1.12;color:var(--tealdk);font-weight:700;text-wrap:balance}
+header p.sub{margin:6px 0 0;color:var(--mut);font-size:14.5px;font-weight:400}
+main{padding:8px 14px 40px}
+section{padding:24px 0 14px;border-bottom:1px solid var(--rule)}
+h2{margin:0 0 4px;font-size:21px;line-height:1.2;color:var(--tealdk);display:flex;gap:12px;align-items:center}
+h2 .n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--teal);color:#fff;font-size:17px;flex:none;font-variant-numeric:tabular-nums}
+p.hint{margin:0 0 14px;color:var(--mut);font-size:15px}
+.grid{display:grid;gap:12px 16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+.grid.s{grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr))}
+label.f{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:700;color:var(--ink)}
+input[type=text],input[type=number],input[type=tel],input[type=datetime-local],input[type=time],select,textarea{font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid var(--rule);border-radius:10px;padding:10px 12px;width:100%;min-height:46px}
+textarea{min-height:84px;resize:vertical}
+input:focus,select:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px solid rgba(35,161,160,.4);outline-offset:1px;border-color:var(--teal)}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.seg label,.opt label{display:flex;align-items:flex-start;gap:10px;border:1.5px solid var(--rule);background:#fff;border-radius:10px;padding:10px 12px;cursor:pointer;min-height:46px;font-size:15px}
+.seg input,.opt input{margin:3px 0 0;width:18px;height:18px;flex:none;accent-color:var(--tealdk)}
+.seg label:has(input:checked),.opt label:has(input:checked){border-color:var(--teal);background:var(--tealbg);color:var(--tealtxt)}
+.ci label:has(input:checked){border-color:var(--acc);background:var(--accbg);color:#8a1c26}
+.ci input{accent-color:var(--acc)}
+.opt{display:grid;gap:6px}
+.item{border-top:1px solid var(--rule);padding:16px 0 6px}
+.item:first-of-type{border-top:0;padding-top:4px}
+.item h3{margin:0 0 2px;font-size:16.5px;color:var(--ink)}
+.item p{margin:0 0 8px;color:var(--mut);font-size:14px}
+.pts{display:inline-grid;place-items:center;min-width:28px;height:24px;border-radius:6px;background:var(--soft);font-weight:700;color:var(--tealdk);font-variant-numeric:tabular-nums;font-size:14px}
+label:has(input:checked) .pts{background:var(--teal);color:#fff}
+.ci label:has(input:checked) .pts{background:var(--acc)}
+.sub{font-size:15px;font-weight:700;margin:16px 0 8px;color:var(--tealdk)}
+.callout{border-radius:10px;padding:10px 12px;font-size:15px;margin:12px 0 0;background:var(--tealbg);color:var(--tealtxt);border-left:4px solid var(--teal)}
+.callout.w{background:var(--orgbg);color:#8a4500;border-left-color:var(--org)}
+.callout.g{background:var(--okbg);color:var(--tealtxt);border-left-color:var(--tealdk)}
+ol.steps{margin:0 0 12px;padding:0;list-style:none;display:grid;gap:6px}
+a.btnl{display:inline-block;margin-top:10px;color:var(--tealdk);font-weight:700}
+.rotas{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 16px}
+a.rbtn{flex:1 1 200px;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 16px;border-radius:10px;border:1.5px solid var(--teal);background:#fff;color:var(--tealdk);font-weight:700;text-decoration:none}
+a.rbtn:active{background:var(--tealbg)}
+[hidden]{display:none!important}
+.app{margin:16px 0 4px;border:1.5px solid var(--teal);border-radius:14px;background:var(--soft);padding:14px 16px}
+.app h2{font-size:18px}
+.app h2 .n{background:var(--org)}
+.app p{margin:0 0 10px;font-size:15px}
+.app .row{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px}
+.app .row a,.app .row button{flex:1 1 200px}
+.app a.ab{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 14px;border-radius:10px;font-weight:700;text-decoration:none;border:1.5px solid var(--teal);background:#fff;color:var(--tealdk);text-align:center}
+.app a.ab.pri,.app button.pri{background:var(--tealdk);color:#fff;border-color:var(--tealdk)}
+.app .tabs{display:flex;gap:6px;margin:12px 0 0;flex-wrap:wrap}
+.app .tabs button{min-height:40px;padding:8px 12px;background:#fff;border:1.5px solid var(--rule);color:var(--ink);font-size:14.5px}
+.app .tabs button[aria-selected=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+.app .pan{background:#fff;border:1px solid var(--rule);border-radius:10px;padding:12px 14px;margin:8px 0 0}
+.app .pan ol{margin:0;padding-left:22px;display:grid;gap:6px;font-size:15px}
+.app .pan .nt{margin:10px 0 0;font-size:13.5px;color:var(--mut)}
+.app .lk{display:flex;gap:8px;align-items:center;margin:10px 0 0}
+.app .lk input{font-size:13px;min-height:40px;padding:6px 10px;color:var(--mut)}
+.app .lk button{min-height:40px;padding:8px 12px;flex:none}
+.app.inapp{border-color:var(--org);background:var(--orgbg)}
+.app .warn{display:none;font-weight:700;color:#8a4500}
+.app.inapp .warn{display:block}
+.app button.big{font-size:18px;letter-spacing:.06em;min-height:54px}
+.app .pt{margin:0 0 8px;font-weight:700;font-size:15px}
+.app ol.ios{list-style:none;padding:0}
+.app ol.ios li{display:flex;gap:10px;align-items:flex-start}
+.app ol.ios .ic{flex:none;display:inline-grid;place-items:center;width:34px;height:34px;border-radius:8px;background:var(--tealbg);color:#0a84ff;font-weight:700}
+#offline{margin:12px 0 0}
+kbd{font:inherit;font-weight:700;background:var(--soft);border:1px solid var(--rule);border-radius:5px;padding:0 5px}
+#saida .fal{margin:10px 0 0}
+.bar{position:sticky;bottom:0;z-index:5;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-top:3px solid var(--teal);padding:10px 14px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -4px 18px rgba(5,88,78,.12)}
+.bar .in{max-width:880px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.kpi{display:flex;gap:10px;flex:1;min-width:250px;font-size:12.5px;color:var(--mut)}
+.kpi>div{background:var(--soft);border:1px solid var(--rule);border-radius:8px;padding:4px 10px}
+.kpi b{display:block;font-size:19px;color:var(--tealdk);font-variant-numeric:tabular-nums}
+button{font:inherit;font-weight:700;border:0;border-radius:10px;padding:12px 16px;min-height:46px;cursor:pointer}
+button.p,a.btn{background:var(--tealdk);color:#fff}
+a.btn{font-weight:700;border-radius:10px;padding:12px 18px;min-height:46px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+button.s{background:#fff;color:var(--tealdk);border:1.5px solid var(--teal)}
+button.t{background:#fff;color:var(--acc);border:1.5px solid var(--rule)}
+#msg{max-width:880px;margin:8px auto 0;font-size:14px;font-weight:700;color:var(--tealtxt);display:none;max-height:4.4em;overflow:auto}
+#msg.err{color:var(--acc)}
+#msg.on{display:block}
+footer{padding:22px 14px 30px;font-size:13.5px;color:var(--mut)}
+.au{display:flex;gap:18px;align-items:flex-start;padding:18px;border:1px solid var(--rule);border-top:4px solid var(--teal);border-radius:12px;background:rgba(255,255,255,.94);color:var(--ink)}
+.au img{height:54px;width:auto;flex:none}
+.au p{margin:0 0 7px;font-size:14px}
+.au .an{font-size:17px;font-weight:700;color:var(--tealdk)}
+.au .cp{font-size:12.5px;color:var(--mut)}
+.nosel,header,footer,h2,h3,p.hint,.item p,.callout,.sub,ol.steps span{-webkit-user-select:none;user-select:none}
+#out,input,textarea,select{-webkit-user-select:text;user-select:text}
+@media (max-width:600px){header img{height:48px}.kpi{min-width:100%}.kpi>div{flex:1}.bar .in{gap:8px}.bar button,.bar a.btn{flex:1 1 auto;padding:10px 10px;font-size:15px;white-space:nowrap}.bar a.btn{flex-basis:100%}.au{flex-direction:column}}
+@media print{.bar{display:none}}
+</style>
+</head>
+<body>
+<header><div class="in">
+<img src="data:image/png;base64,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" alt="Hospital Regional Norte" draggable="false">
+<div class="ht">
+<p class="eb">Unidade de AVC · Hospital Regional Norte · Sobral/CE</p>
+<h1>Ficha de pré-regulação de AVC</h1>
+<p class="sub">Preencha antes de acionar o SAMU. Ao final, envie o texto da ficha pelo WhatsApp no grupo de regulação e anexe o vídeo do exame em seguida. Os dados ficam somente neste aparelho: nada é armazenado pela página.</p>
+</div>
+</div></header>
+<main>
+<div class="app nosel" id="acesso" hidden>
+<h2><span class="n">★</span>Instale a ficha no seu aparelho</h2>
+<p class="warn" id="avinapp">A ficha foi aberta dentro do WhatsApp (ou de outro aplicativo), que não permite instalar. Toque em “Abrir no navegador” e instale por lá.</p>
+<p id="txinst">Instalada, a ficha ganha o ícone do HRN na tela inicial, abre com um toque, em tela cheia, e funciona mesmo sem internet.</p>
+<div class="row">
+<button class="pri big" type="button" id="binst">INSTALAR</button>
+<a class="ab" id="openbr" href="#" target="_blank" rel="noopener" hidden>Abrir no navegador</a>
+</div>
+<div id="instal" hidden>
+<div class="pan" id="pios" hidden>
+<p class="pt">No iPhone, a Apple não permite que um site se instale sozinho. São 3 toques, no <b>Safari</b>:</p>
+<ol class="ios">
+<li><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 11H6a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span>Toque em <b>Compartilhar</b>, o quadrado com a seta para cima. No iOS mais recente, ele fica no botão <kbd>⋯</kbd> ao lado do endereço.</span></li>
+<li><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 8v8M8 12h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span>Role a lista para baixo e toque em <b>Adicionar à Tela de Início</b>.</span></li>
+<li><span class="ic">✓</span><span>Deixe <b>Abrir como app web</b> ligado, se aparecer, e toque em <b>Adicionar</b>. O ícone do HRN aparece na tela inicial.</span></li>
+</ol>
+<p class="nt" id="iosnsafari" hidden>Você não está no Safari. Copie o link abaixo, abra o Safari e cole na barra de endereço.</p>
+</div>
+<div class="pan" id="pand" hidden>
+<p class="pt">Se o botão INSTALAR não abrir a janela de instalação:</p>
+<ol><li>Abra a ficha no <b>Chrome</b>.</li><li>Toque nos três pontinhos <kbd>⋮</kbd> no canto superior direito.</li><li>Toque em <b>Instalar aplicativo</b> (ou <b>Adicionar à tela inicial</b> → <b>Instalar</b>).</li></ol>
+<p class="nt">No Samsung Internet: toque em <kbd>≡</kbd> → <b>Adicionar página a</b> → <b>Tela inicial</b>.</p>
+</div>
+<div class="pan" id="ppc" hidden>
+<p class="pt">Se o botão INSTALAR não abrir a janela de instalação:</p>
+<ol><li><b>Chrome:</b> clique no ícone de instalar <kbd>⊕</kbd> na barra de endereço, ou menu <kbd>⋮</kbd> → <b>Transmitir, salvar e compartilhar</b> → <b>Instalar página como app</b>.</li>
+<li><b>Edge:</b> menu <kbd>…</kbd> → <b>Aplicativos</b> → <b>Instalar este site como um aplicativo</b>.</li>
+<li><b>Mac (Safari):</b> menu <b>Arquivo</b> → <b>Adicionar ao Dock</b>.</li></ol>
+</div>
+</div>
+<div class="lk"><input type="text" id="linkf" readonly aria-label="Link da ficha"><button class="s" type="button" id="bcplink">Copiar link</button></div>
+</div>
+<div class="callout w" id="offline" hidden>Sem internet no momento. Você pode preencher e copiar a ficha normalmente; para abrir as rotas e enviar pelo WhatsApp, é preciso conexão.</div>
+<form id="f" novalidate>
+
+<section>
+<h2><span class="n">1</span>Identificação</h2>
+<p class="hint">Paciente e unidade solicitante.</p>
+<div class="grid">
+<label class="f">Nome completo do paciente<input type="text" id="nome" autocomplete="off"></label>
+<label class="f">Idade (anos)<input type="number" id="idade" min="0" max="120" inputmode="numeric"></label>
+<label class="f">Sexo<select id="sexo"><option value="">—</option><option>Feminino</option><option>Masculino</option></select></label>
+<label class="f">Município onde mora<input type="text" id="mora" list="muns" autocomplete="off"></label>
+<label class="f">Peso estimado (kg)<input type="number" id="peso" min="20" max="250" inputmode="decimal"></label>
+</div>
+<div class="sub">Unidade solicitante</div>
+<div class="grid">
+<label class="f">Unidade de origem<input type="text" id="unidade" placeholder="Hospital, UPA ou UBS"></label>
+<label class="f">Município da unidade<input type="text" id="munun" list="muns" autocomplete="off"></label>
+<label class="f">Médico solicitante<input type="text" id="medico"></label>
+<label class="f">CRM<input type="text" id="crm" inputmode="numeric"></label>
+<label class="f">Telefone para contato<input type="tel" id="fone"></label>
+</div>
+</section>
+
+<section>
+<h2><span class="n">2</span>Queixa principal</h2>
+<p class="hint">O que motivou a busca pelo serviço de saúde, em uma frase.</p>
+<textarea id="qp" style="min-height:56px" placeholder="Ex.: fraqueza súbita no lado direito e dificuldade para falar"></textarea>
+</section>
+
+<section>
+<h2><span class="n">3</span>História da doença atual</h2>
+<p class="hint">Objetiva: como começou, evolução, antecedentes relevantes e medicações em uso.</p>
+<textarea id="hda" style="min-height:120px"></textarea>
+</section>
+
+<section>
+<h2><span class="n">4</span>Horários</h2>
+<p class="hint">Estes dados definem a janela de tratamento. Informe data e hora.</p>
+<div class="grid" style="margin-bottom:14px">
+<label class="f">Hora em que o paciente chegou a esta unidade (hospital, UPA ou UBS onde está sendo atendido)<input type="datetime-local" id="tchegou"></label>
+</div>
+<div class="sub">Início dos sintomas</div>
+<div class="seg" id="tipoini">
+<label><input type="radio" name="ini" value="presenciado" checked>Início presenciado</label>
+<label><input type="radio" name="ini" value="nao">Início não presenciado ou ao acordar</label>
+</div>
+<div class="grid" id="boxpres">
+<label class="f">Início dos sintomas<input type="datetime-local" id="tinicio"></label>
+</div>
+<div class="grid" id="boxnao" hidden>
+<label class="f">Última vez em que foi visto bem<input type="datetime-local" id="tbem"></label>
+<label class="f">Momento em que foi encontrado com sintomas<input type="datetime-local" id="tachado"></label>
+</div>
+<div class="callout" id="tempoinfo">Informe o horário para calcular o tempo de sintomas.</div>
+</section>
+
+<section>
+<h2><span class="n">5</span>Exame neurológico — NIHSS</h2>
+<p class="hint">Marque uma opção em cada item. A pontuação é somada automaticamente.</p>
+<div id="nihss"></div>
+<div class="callout" id="nihinfo"></div>
+</section>
+
+<section>
+<h2><span class="n">6</span>Sinais vitais no momento</h2>
+<div class="grid s">
+<label class="f">PA sistólica (mmHg)<input type="number" id="pas" inputmode="numeric"></label>
+<label class="f">PA diastólica (mmHg)<input type="number" id="pad" inputmode="numeric"></label>
+<label class="f">Frequência cardíaca (bpm)<input type="number" id="fc" inputmode="numeric"></label>
+<label class="f">Frequência respiratória (irpm)<input type="number" id="fr" inputmode="numeric"></label>
+<label class="f">Saturação de O₂ (%)<input type="number" id="spo2" inputmode="numeric"></label>
+<label class="f">Temperatura (°C)<input type="number" id="temp" inputmode="decimal" step="0.1"></label>
+<label class="f">Glicemia capilar (mg/dL)<input type="number" id="hgt" inputmode="numeric"></label>
+<label class="f">Glasgow (3–15)<input type="number" id="gcs" min="3" max="15" inputmode="numeric"></label>
+</div>
+<div class="sub">Oxigênio suplementar</div>
+<div class="seg" id="o2box">
+<label><input type="radio" name="o2" value="Não, em ar ambiente">Não, ar ambiente</label>
+<label><input type="radio" name="o2" value="Cateter nasal">Cateter nasal</label>
+<label><input type="radio" name="o2" value="Máscara">Máscara</label>
+<label><input type="radio" name="o2" value="Ventilação mecânica">Ventilação mecânica</label>
+</div>
+<div class="grid s"><label class="f">Fluxo de O₂ (L/min), se em uso<input type="number" id="o2l" inputmode="decimal"></label></div>
+<div class="callout w" id="vitinfo" hidden></div>
+</section>
+
+<section>
+<h2><span class="n">7</span>Contraindicações à trombólise endovenosa</h2>
+<p class="hint">Marque o que estiver presente. A lista serve à triagem; a decisão é do neurologista da Unidade de AVC.</p>
+<div class="sub">Absolutas</div>
+<div class="opt ci" id="ciabs"></div>
+<div class="sub">Relativas</div>
+<div class="opt ci" id="cirel"></div>
+<div class="sub">Anticoagulante ou antiagregante em uso</div>
+<div class="grid">
+<label class="f">Qual medicamento<input type="text" id="acnome" placeholder="Ex.: varfarina, rivaroxabana, AAS"></label>
+<label class="f">Última dose (data e hora)<input type="datetime-local" id="acdose"></label>
+</div>
+<div class="seg" style="margin-top:12px"><label><input type="checkbox" id="cinone">Revisei a lista e nenhuma contraindicação foi identificada</label></div>
+</section>
+
+<section>
+<h2><span class="n">8</span>Vídeo do exame físico</h2>
+<p class="hint">Grave com a câmera do celular um único vídeo, com o paciente deitado em decúbito dorsal, seguindo os passos na ordem. Marque cada passo filmado.</p>
+<ol class="steps opt" id="steps"></ol>
+<div class="callout w">O vídeo não é enviado por esta ficha. Grave-o com a câmera do celular e anexe-o no grupo do WhatsApp logo após enviar o texto da ficha.</div>
+</section>
+
+<section>
+<h2><span class="n">9</span>Deslocamento até a Unidade de AVC</h2>
+<p class="hint">Use o tempo real de agora no Google Maps ou no Waze, não uma estimativa de memória. Os botões abrem a rota da sua localização atual até o HRN; autorize o acesso à localização se o aplicativo pedir.</p>
+<div class="rotas">
+<a class="rbtn" id="rota" href="https://www.google.com/maps/dir/?api=1&amp;destination=-3.6765533,-40.3685704&amp;travelmode=driving" target="_blank" rel="noopener">Abrir rota no Google Maps</a>
+<a class="rbtn" id="rotaw" href="https://waze.com/ul?ll=-3.6765533,-40.3685704&amp;navigate=yes" target="_blank" rel="noopener">Abrir rota no Waze</a>
+</div>
+<div class="grid">
+<label class="f">Tempo de trajeto agora (minutos)<input type="number" id="desl" min="1" max="600" inputmode="numeric"></label>
+<label class="f">Aplicativo consultado<select id="app"><option value="">—</option><option>Google Maps</option><option>Waze</option></select></label>
+<label class="f">Horário da consulta<input type="time" id="hcons"></label>
+</div>
+<div class="sub">Ambulância e equipe prontas para sair agora?</div>
+<div class="seg" id="ambbox">
+<label><input type="radio" name="amb" value="Sim, saída imediata após o aceite">Sim, saída imediata</label>
+<label><input type="radio" name="amb" value="Não">Não</label>
+</div>
+<div class="grid"><label class="f">Se não, previsão de saída (minutos)<input type="number" id="ambprev" inputmode="numeric"></label></div>
+<div class="callout" id="deslinfo" hidden></div>
+</section>
+
+<section id="saida">
+<h2><span class="n">10</span>Texto para o grupo de regulação</h2>
+<p class="hint">Toque em “Enviar pelo WhatsApp” para abrir o aplicativo com a ficha pronta e escolher o grupo. Se preferir, copie o texto abaixo e cole no grupo. Depois, anexe o vídeo.</p>
+<textarea id="out" style="min-height:260px;font-size:16px" placeholder="O texto da ficha aparece aqui ao tocar em Copiar texto ou Enviar pelo WhatsApp."></textarea>
+<div class="seg" style="margin:12px 0 0"><button class="s" type="button" id="bcopy2">Copiar texto</button><button class="s" type="button" id="bshare" hidden>Compartilhar…</button><button class="s" type="button" id="bsel">Selecionar todo o texto</button></div>
+<div class="callout w fal" id="falta" hidden></div>
+</section>
+</form>
+<datalist id="muns"></datalist>
+</main>
+<footer><div class="in">
+<div class="au">
+<img src="data:image/png;base64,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" alt="" draggable="false">
+<div>
+<p class="an">Idealizador e autor: Dr. Espártaco Moraes Lima Ribeiro</p>
+<p>Médico neurologista · CRM-CE 10838 · RQE 10592<br>Coordenador médico da Unidade de AVC do Hospital Regional Norte · Sobral/CE</p>
+<p>Ferramenta desenvolvida pelo autor com apoio de inteligência artificial (Claude, Anthropic).</p>
+<p class="cp">© 2026 Espártaco Moraes Lima Ribeiro. Todos os direitos reservados. Proibida a reprodução, adaptação ou distribuição, total ou parcial, sem autorização prévia e por escrito do autor (Leis nº 9.610/1998 e nº 9.609/1998).</p>
+<p class="cp">Versão 3.0 (aplicativo) · dezembro de 2026. A ficha apoia a comunicação com a regulação; a decisão terapêutica final é da equipe médica da Unidade de AVC.</p>
+</div>
+</div>
+</div></footer>
+
+<div class="bar"><div class="in">
+<div class="kpi"><div>NIHSS<b id="knih">—</b></div><div>Sintomas<b id="ktempo">—</b></div><div>Na chegada<b id="kcheg">—</b></div></div>
+<a class="p btn" id="bwa" href="https://wa.me/" target="_blank" rel="noopener">Enviar pelo WhatsApp</a>
+<button class="s" type="button" id="bcopy">Copiar texto</button>
+<button class="t" type="button" id="bclear" >Limpar</button>
+</div><div id="msg" role="status"></div></div>
+
+<script>
+/* Ficha de pré-regulação de AVC — Hospital Regional Norte (HRN), Sobral/CE
+    Idealizador e autor: Dr. Espártaco Moraes Lima Ribeiro — Médico Neurologista, CRM-CE 10838, RQE 10592
+    Coordenador médico da Unidade de AVC do Hospital Regional Norte
+    Desenvolvido com apoio de inteligência artificial (Claude, Anthropic).
+    © 2026 Espártaco Moraes Lima Ribeiro. Todos os direitos reservados. Proibida a reprodução, adaptação ou
+    distribuição, total ou parcial, sem autorização prévia e por escrito do autor (Leis nº 9.610/1998 e nº 9.609/1998).
+    Versão: PRE-REG-AVC-HRN 3.0 */
+const VER="PRE-REG-AVC-HRN 3.0",AUT="Ficha de pré-regulação de AVC HRN v3.0 · © 2026 Dr. Espártaco Moraes Lima Ribeiro (CRM-CE 10838) · reprodução proibida sem autorização";
+(function(){const ok=e=>{const t=e.target&&e.target.nodeType===1?e.target:(e.target&&e.target.parentElement);return !!(t&&t.closest&&t.closest("input,textarea,select,#out"))};
+document.addEventListener("contextmenu",e=>{if(!ok(e))e.preventDefault()});
+document.addEventListener("copy",e=>{if(!copiando&&!ok(e))e.preventDefault()});
+document.addEventListener("dragstart",e=>{if(e.target.tagName==="IMG")e.preventDefault()});
+try{console.info("%cFicha de pré-regulação de AVC — HRN","font-weight:bold;color:#057d6e","\n© 2026 Dr. Espártaco Moraes Lima Ribeiro. Todos os direitos reservados. Reprodução proibida sem autorização prévia e por escrito do autor.")}catch(_){}})();
+const $=id=>document.getElementById(id);
+const MUNS="Acaraú,Alcântaras,Ararendá,Barroquinha,Bela Cruz,Camocim,Cariré,Carnaubal,Catunda,Chaval,Coreaú,Crateús,Croatá,Cruz,Forquilha,Frecheirinha,Graça,Granja,Groaíras,Guaraciaba do Norte,Hidrolândia,Ibiapina,Independência,Ipaporanga,Ipu,Ipueiras,Irauçuba,Itarema,Jijoca de Jericoacoara,Marco,Martinópole,Massapê,Meruoca,Monsenhor Tabosa,Moraújo,Morrinhos,Mucambo,Nova Russas,Novo Oriente,Pacujá,Pires Ferreira,Poranga,Quiterianópolis,Reriutaba,Santa Quitéria,Santana do Acaraú,São Benedito,Senador Sá,Sobral,Tamboril,Tianguá,Ubajara,Uruoca,Varjota,Viçosa do Ceará".split(",");
+$("muns").innerHTML=MUNS.map(m=>`<option value="${m}">`).join("");
+
+const NIH=[
+["1a","Nível de consciência","",["Alerta","Sonolento: desperta com estímulo leve","Torporoso: exige estímulo repetido ou doloroso","Coma: apenas respostas reflexas ou nenhuma"]],
+["1b","Perguntas: mês atual e idade","",["Responde as duas corretamente","Responde uma corretamente","Não responde nenhuma corretamente"]],
+["1c","Comandos: abrir e fechar os olhos; apertar e soltar a mão","",["Executa os dois","Executa um","Não executa nenhum"]],
+["2","Olhar conjugado","Movimentos oculares horizontais.",["Normal","Paralisia parcial do olhar","Desvio forçado ou paralisia total do olhar"]],
+["3","Campos visuais","",["Sem perda visual","Hemianopsia parcial","Hemianopsia completa","Hemianopsia bilateral ou cegueira"]],
+["4","Paralisia facial","Pedir para mostrar os dentes e fechar os olhos com força.",["Movimento simétrico normal","Leve: apagamento do sulco nasolabial, assimetria ao sorrir","Parcial: paralisia da face inferior","Completa: face superior e inferior"]],
+["5a","Força do braço esquerdo","Deitado, braço a 45° por 10 segundos.",["Sem queda em 10 s","Queda antes de 10 s, sem tocar o leito","Algum esforço contra a gravidade, mas cai no leito","Nenhum esforço contra a gravidade","Nenhum movimento"],1],
+["5b","Força do braço direito","Deitado, braço a 45° por 10 segundos.",["Sem queda em 10 s","Queda antes de 10 s, sem tocar o leito","Algum esforço contra a gravidade, mas cai no leito","Nenhum esforço contra a gravidade","Nenhum movimento"],1],
+["6a","Força da perna esquerda","Deitado, perna elevada por 5 segundos.",["Sem queda em 5 s","Queda antes de 5 s, sem tocar o leito","Algum esforço contra a gravidade, mas cai no leito","Nenhum esforço contra a gravidade","Nenhum movimento"],1],
+["6b","Força da perna direita","Deitado, perna elevada por 5 segundos.",["Sem queda em 5 s","Queda antes de 5 s, sem tocar o leito","Algum esforço contra a gravidade, mas cai no leito","Nenhum esforço contra a gravidade","Nenhum movimento"],1],
+["7","Ataxia de membros","Índex-nariz e calcanhar-joelho.",["Ausente","Presente em um membro","Presente em dois membros"]],
+["8","Sensibilidade","Dor ao estímulo com agulha ou retirada ao estímulo doloroso.",["Normal","Perda leve a moderada","Perda grave ou total"]],
+["9","Linguagem","Nomear objetos, descrever uma figura, ler frases.",["Normal","Afasia leve a moderada","Afasia grave","Mudo ou afasia global"]],
+["10","Disartria","",["Articulação normal","Leve a moderada: palavras arrastadas, mas compreensível","Grave: fala ininteligível ou anartria"],1],
+["11","Extinção ou negligência","Estímulo simultâneo bilateral, visual e tátil.",["Normal","Em uma modalidade sensorial","Grave ou em mais de uma modalidade"]]
+];
+$("nihss").innerHTML=NIH.map(([k,t,d,o,nt])=>`<div class="item"><h3>${k}. ${t}</h3>${d?`<p>${d}</p>`:""}<div class="opt">${o.map((x,i)=>`<label><input type="radio" name="n${k}" value="${i}"><span class="pts">${i}</span><span>${x}</span></label>`).join("")}${nt?`<label><input type="radio" name="n${k}" value="NT"><span class="pts">NT</span><span>Não testável (amputação, anquilose ou intubação)</span></label>`:""}</div></div>`).join("");
+
+const CIA=["Hemorragia intracraniana atual ou prévia","Suspeita clínica de hemorragia subaracnóidea","Suspeita de dissecção aguda de aorta","AVC isquêmico nos últimos 3 meses","Traumatismo cranioencefálico grave nos últimos 3 meses","Cirurgia intracraniana ou intraespinhal nos últimos 3 meses","Neoplasia intracraniana ou malformação vascular cerebral conhecida","Sangramento interno ativo","Neoplasia ou sangramento gastrointestinal nos últimos 21 dias","Endocardite infecciosa","PAS > 185 ou PAD > 110 mmHg refratária ao tratamento","Uso de varfarina com INR > 1,7 ou INR desconhecido","Heparina em dose plena nas últimas 48 horas","Anticoagulante oral direto (rivaroxabana, apixabana, dabigatrana, edoxabana) nas últimas 48 horas","Plaquetas < 100.000/mm³ ou coagulopatia conhecida","Glicemia < 50 mg/dL não corrigida","Punção arterial em local não compressível nos últimos 7 dias"];
+const CIR=["Déficit leve e não incapacitante, ou melhora rápida e completa","Idade acima de 80 anos com mais de 3 horas de sintomas","Cirurgia de grande porte ou trauma grave nos últimos 14 dias","Sangramento urinário nos últimos 21 dias","Infarto agudo do miocárdio nos últimos 3 meses","Punção lombar nos últimos 7 dias","Gravidez ou puerpério recente","Crise convulsiva no início dos sintomas","Aneurisma intracraniano não roto conhecido","Dependência funcional importante antes do evento"];
+const cb=(arr,p)=>arr.map((x,i)=>`<label><input type="checkbox" data-ci="${p}" value="${i}"><span>${x}</span></label>`).join("");
+$("ciabs").innerHTML=cb(CIA,"a");$("cirel").innerHTML=cb(CIR,"r");
+
+const STEPS=["Nomear um objeto mostrado, como caneta ou óculos","Repetir duas palavras, como “bola” e “rosa”","Cumprir ordens simples: fechar bem os olhos e abrir grande a boca","Deitado, elevar o braço direito a cerca de 45° e manter por pelo menos 10 segundos","Deitado, elevar o braço esquerdo a cerca de 45° e manter por pelo menos 10 segundos","Deitado, elevar a perna direita, com a coxa fletida sobre o quadril em ângulo maior que 90°, e manter por 5 segundos","Deitado, elevar a perna esquerda da mesma forma e manter por 5 segundos"];
+$("steps").innerHTML=STEPS.map((x,i)=>`<li><label><input type="checkbox" data-step="${i}"><span><b>${i+1}.</b> ${x}</span></label></li>`).join("");
+
+const pad=n=>String(n).padStart(2,"0");
+const now=new Date();
+$("hcons").value=pad(now.getHours())+":"+pad(now.getMinutes());
+const rv=n=>{const e=document.querySelector(`input[name="${n}"]:checked`);return e?e.value:""};
+const fmtDT=v=>{if(!v)return"";const d=new Date(v);if(isNaN(d))return"";return `${pad(d.getDate())}/${pad(d.getMonth()+1)}/${d.getFullYear()} às ${pad(d.getHours())}:${pad(d.getMinutes())}`};
+const hm=m=>{m=Math.round(m);const s=m<0?"-":"";m=Math.abs(m);return s+Math.floor(m/60)+"h"+pad(m%60)};
+
+function nihScore(){let tot=0,done=0,nt=[];NIH.forEach(([k])=>{const v=rv("n"+k);if(v==="")return;done++;if(v==="NT")nt.push(k);else tot+=+v});return{tot,done,nt}}
+function refTime(){const pres=rv("ini")==="presenciado";const v=pres?$("tinicio").value:$("tbem").value;const d=v?new Date(v):null;return d&&!isNaN(d)?d:null}
+
+function update(){
+  const pres=rv("ini")==="presenciado";$("boxpres").hidden=!pres;$("boxnao").hidden=pres;
+  const n=nihScore();
+  $("knih").textContent=n.done?n.tot+(n.done<NIH.length?"*":""):"—";
+  $("nihinfo").textContent=n.done===NIH.length?`NIHSS total: ${n.tot} ponto(s)${n.nt.length?" — itens não testáveis: "+n.nt.join(", "):""}.`:`NIHSS parcial: ${n.tot} ponto(s) em ${n.done} de ${NIH.length} itens preenchidos.`;
+  $("nihinfo").className="callout"+(n.done===NIH.length?" g":"");
+  const t=refTime(),ti=$("tempoinfo"),desl=+$("desl").value||0,amb=rv("amb")==="Não"?(+$("ambprev").value||0):0;
+  let mins=null;
+  if(t){mins=(Date.now()-t.getTime())/60000;
+    if(mins<0){ti.textContent="O horário informado está no futuro. Confira a data e a hora.";ti.className="callout w";mins=null}
+    else{ti.textContent=`${pres?"Tempo desde o início dos sintomas":"Tempo desde a última vez em que foi visto bem"}: ${hm(mins)}.`+(mins>270?" Já ultrapassa 4h30.":"");ti.className="callout"+(mins>270?" w":"")}
+  }else{ti.textContent="Informe o horário para calcular o tempo de sintomas.";ti.className="callout"}
+  $("ktempo").textContent=mins!=null?hm(mins):"—";
+  const di=$("deslinfo");
+  if(mins!=null&&desl>0){const ch=mins+desl+amb;$("kcheg").textContent=hm(ch);di.hidden=false;
+    di.textContent=`Saindo ${amb?"em "+amb+" min":"agora"}, o paciente chega à Unidade de AVC com cerca de ${hm(ch)} de sintomas`+(ch>270?" — além da janela de 4h30. Informe isso ao solicitar a regulação.":` — restam ${hm(270-ch)} para o limite de 4h30. Cada minuto até a saída conta.`);
+    di.className="callout"+(ch>270?" w":" g")}
+  else{$("kcheg").textContent="—";di.hidden=true}
+  const w=[],pas=+$("pas").value,pd=+$("pad").value,sp=+$("spo2").value,hg=+$("hgt").value;
+  if(pas>185||pd>110)w.push("PA acima de 185/110 mmHg: valor que impede a trombólise enquanto não controlado.");
+  if(sp&&sp<94)w.push("Saturação abaixo de 94%: avaliar oxigênio suplementar.");
+  if(hg&&hg<50)w.push("Glicemia abaixo de 50 mg/dL: corrigir e reavaliar o déficit.");
+  if(hg>400)w.push("Glicemia acima de 400 mg/dL.");
+  $("vitinfo").hidden=!w.length;$("vitinfo").textContent=w.join(" ");
+}
+document.addEventListener("input",update);document.addEventListener("change",update);setInterval(update,30000);
+
+function collect(){
+  const v=id=>$(id).value.trim(),pres=rv("ini")==="presenciado",n=nihScore(),t=refTime();
+  const mins=t?(Date.now()-t.getTime())/60000:null,desl=+v("desl")||0,amb=rv("amb")==="Não"?(+v("ambprev")||0):0;
+  const d=new Date(),S=[];
+  S.push(["IDENTIFICAÇÃO",[["Nome",v("nome")],["Idade",v("idade")?v("idade")+" anos":""],["Sexo",v("sexo")],["Município onde mora",v("mora")],["Peso estimado",v("peso")?v("peso")+" kg":""],["Unidade de origem",v("unidade")],["Município da unidade",v("munun")],["Médico solicitante",v("medico")+(v("crm")?" — CRM "+v("crm"):"")],["Telefone",v("fone")]]]);
+  S.push(["QUEIXA PRINCIPAL",[["",v("qp")]]]);
+  S.push(["HISTÓRIA DA DOENÇA ATUAL",[["",v("hda")]]]);
+  const tc=v("tchegou")?new Date(v("tchegou")):null,dorig=tc&&t&&!isNaN(tc)?(tc-t)/60000:null;
+  const HX=[["Chegada à unidade de origem",fmtDT(v("tchegou"))],["Dos sintomas à chegada à unidade de origem",dorig!=null&&dorig>=0?hm(dorig):""]];
+  S.push(["HORÁRIOS",HX.concat(pres?[["Início presenciado",fmtDT(v("tinicio"))],["Tempo de sintomas no preenchimento",mins!=null&&mins>=0?hm(mins):""]]:[["Início","não presenciado ou ao acordar"],["Última vez visto bem",fmtDT(v("tbem"))],["Encontrado com sintomas",fmtDT(v("tachado"))],["Tempo desde que foi visto bem",mins!=null&&mins>=0?hm(mins):""]])]);
+  const nl=NIH.map(([k,tt,,o])=>{const x=rv("n"+k);return[`${k}. ${tt}`,x===""?"não preenchido":x==="NT"?"NT — não testável":`${x} — ${o[+x]}`]});
+  nl.unshift(["NIHSS TOTAL",n.done===NIH.length?String(n.tot):`${n.tot} (parcial: ${n.done} de ${NIH.length} itens)`]);
+  S.push(["EXAME NEUROLÓGICO — NIHSS",nl]);
+  const o2=rv("o2");
+  S.push(["SINAIS VITAIS",[["Pressão arterial",v("pas")||v("pad")?`${v("pas")||"?"} x ${v("pad")||"?"} mmHg`:""],["Frequência cardíaca",v("fc")?v("fc")+" bpm":""],["Frequência respiratória",v("fr")?v("fr")+" irpm":""],["Saturação de O2",v("spo2")?v("spo2")+"%":""],["Oxigênio suplementar",o2?o2+(v("o2l")&&!o2.startsWith("Não")?` — ${v("o2l")} L/min`:""):""],["Temperatura",v("temp")?v("temp")+" °C":""],["Glicemia capilar",v("hgt")?v("hgt")+" mg/dL":""],["Glasgow",v("gcs")]]]);
+  const pick=p=>[...document.querySelectorAll(`input[data-ci="${p}"]:checked`)].map(e=>(p==="a"?CIA:CIR)[+e.value]);
+  const a=pick("a"),r=pick("r");
+  S.push(["CONTRAINDICAÇÕES À TROMBÓLISE",[["Absolutas",a.length?a.join("; "):($("cinone").checked?"nenhuma identificada":"nenhuma marcada")],["Relativas",r.length?r.join("; "):($("cinone").checked?"nenhuma identificada":"nenhuma marcada")],["Anticoagulante ou antiagregante",v("acnome")?v("acnome")+(v("acdose")?" — última dose em "+fmtDT(v("acdose")):""):""]]]);
+  const st=[...document.querySelectorAll("input[data-step]")].filter(e=>e.checked).length;
+  S.push(["VÍDEO DO EXAME FÍSICO",[["Passos filmados",`${st} de ${STEPS.length}`],["Envio","vídeo anexado no grupo logo após esta ficha"]]]);
+  S.push(["DESLOCAMENTO ATÉ A UNIDADE DE AVC",[["Tempo de trajeto",desl?`${desl} min (${hm(desl)})`:""],["Fonte",v("app")?v("app")+(v("hcons")?" às "+v("hcons"):""):""],["Ambulância e equipe",rv("amb")+(rv("amb")==="Não"&&v("ambprev")?` — previsão de saída em ${v("ambprev")} min`:"")],["Tempo de sintomas previsto na chegada",mins!=null&&mins>=0&&desl?hm(mins+desl+amb):""]]]);
+  return{S,stamp:`${pad(d.getDate())}/${pad(d.getMonth()+1)}/${d.getFullYear()} às ${pad(d.getHours())}:${pad(d.getMinutes())}`,d,nome:v("nome"),n};
+}
+function missing(){const m=[],v=id=>$(id).value.trim(),pres=rv("ini")==="presenciado";
+  if(!v("nome"))m.push("nome");if(!v("idade"))m.push("idade");if(!v("mora"))m.push("município onde mora");if(!v("unidade"))m.push("unidade de origem");if(!v("qp"))m.push("queixa principal");if(!v("hda"))m.push("história");
+  if(!v("tchegou"))m.push("hora de chegada à unidade");if(pres?!v("tinicio"):!v("tbem"))m.push(pres?"horário de início":"última vez visto bem");
+  if(nihScore().done<NIH.length)m.push("NIHSS completo");if(!v("pas")||!v("pad"))m.push("pressão arterial");if(!v("spo2"))m.push("saturação");if(!v("hgt"))m.push("glicemia");
+  if(!document.querySelector('input[data-ci]:checked')&&!$("cinone").checked)m.push("contraindicações");if(!v("desl"))m.push("tempo de deslocamento");return m}
+function asText(c){return "*FICHA DE PRÉ-REGULAÇÃO DE AVC — HRN*\nPreenchida em "+c.stamp+"\n\n"+c.S.map(([t,ls])=>"*"+t+"*\n"+ls.filter(l=>l[1]).map(([k,x])=>k?`${k}: ${x}`:x).join("\n")).join("\n\n")+"\n\n_"+AUT+"_"}
+
+function say(t,err){const m=$("msg");m.textContent=t;m.classList.toggle("on",!!t);m.classList.toggle("err",!!err)}
+function build(){const m=missing(),c=collect();const t=asText(c);$("out").value=t;const f=$("falta");f.hidden=!m.length;f.textContent=m.length?"Campos em branco: "+m.join(", ")+".":"";return{t,m}}
+const aviso=m=>m.length?" Há campos em branco (veja o item 10).":"";
+let copiando=false;
+function copiaExec(t){
+  const ta=document.createElement("textarea");
+  ta.value=t;ta.setAttribute("inputmode","none");ta.setAttribute("aria-hidden","true");
+  ta.style.cssText="position:fixed;top:0;left:0;width:2px;height:2px;padding:0;border:0;opacity:0;font-size:16px;-webkit-user-select:text;user-select:text";
+  document.body.appendChild(ta);
+  const ae=document.activeElement;let ok=false;copiando=true;
+  try{ta.focus({preventScroll:true});ta.select();ta.setSelectionRange(0,t.length);
+    const r=document.createRange();r.selectNodeContents(ta);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);ta.setSelectionRange(0,t.length);
+    ok=document.execCommand("copy")}catch(_){ok=false}
+  copiando=false;ta.remove();try{getSelection().removeAllRanges()}catch(_){}
+  try{if(ae&&ae.focus&&ae!==document.body)ae.focus({preventScroll:true})}catch(_){}
+  return ok}
+async function copiar(t){
+  if(copiaExec(t))return true;
+  try{if(navigator.clipboard&&navigator.clipboard.writeText){await navigator.clipboard.writeText(t);return true}}catch(_){}
+  return false}
+function selOut(){const o=$("out");copiando=true;o.focus();o.setSelectionRange(0,o.value.length);try{o.select()}catch(_){}copiando=false}
+async function acaoCopiar(){
+  const{t,m}=build();const ok=await copiar(t);
+  if(ok){say("Texto copiado. Cole no grupo de regulação e anexe o vídeo."+aviso(m))}
+  else{$("saida").scrollIntoView({block:"start"});selOut();say("A cópia automática foi bloqueada neste navegador. O texto está selecionado no item 10: toque nele, mantenha pressionado e escolha “Copiar”.",true)}}
+$("bcopy").addEventListener("click",acaoCopiar);
+$("bcopy2").addEventListener("click",acaoCopiar);
+$("bwa").addEventListener("click",()=>{const{t,m}=build();$("bwa").href="https://api.whatsapp.com/send?text="+encodeURIComponent(t);
+  say("Abrindo o WhatsApp: escolha o grupo de regulação, envie a ficha e anexe o vídeo em seguida."+aviso(m))});
+$("bsel").addEventListener("click",()=>{if(!$("out").value)build();selOut();say("Texto selecionado. Toque nele, mantenha pressionado e escolha “Copiar”.")});
+if(navigator.share){$("bshare").hidden=false;
+  $("bshare").addEventListener("click",async()=>{const{t,m}=build();
+    try{await navigator.share({text:t});say("Ficha compartilhada."+aviso(m))}
+    catch(e){if(e&&e.name==="AbortError")return;const ok=await copiar(t);say(ok?"Compartilhamento indisponível aqui; o texto foi copiado. Cole no grupo de regulação.":"Compartilhamento indisponível aqui. Use “Enviar pelo WhatsApp” ou copie o texto do item 10.",!ok)}})}
+let armed=0;
+$("bclear").addEventListener("click",()=>{if(Date.now()-armed>4000){armed=Date.now();say("Toque em “Limpar” mais uma vez para apagar todos os campos da ficha.");return}
+  $("f").reset();$("out").value="";$("falta").hidden=true;try{localStorage.removeItem("fichaavc_solicitante")}catch(_){}const n=new Date();$("hcons").value=pad(n.getHours())+":"+pad(n.getMinutes());armed=0;say("Ficha limpa.");update();window.scrollTo(0,0)});
+/* Instalação como aplicativo (PWA) e funcionamento sem internet */
+(function(){
+const ua=navigator.userAgent||"";
+const isIOS=/iPhone|iPad|iPod/i.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
+const isAnd=/Android/i.test(ua);
+const inApp=/WhatsApp|FBAN|FBAV|FB_IAB|Instagram|Line\/|; wv\)|GSA\//i.test(ua);
+const iosSafari=isIOS&&/Safari\//.test(ua)&&!/CriOS|FxiOS|EdgiOS|OPiOS/.test(ua);
+const instalado=()=>window.matchMedia("(display-mode: standalone)").matches||window.matchMedia("(display-mode: minimal-ui)").matches||navigator.standalone===true;
+const LINK=location.origin+location.pathname.replace(/index\.html$/,"");
+const box=$("acesso");$("linkf").value=LINK;
+let evento=null;
+function mostra(){box.hidden=instalado()}
+mostra();
+if(inApp){box.classList.add("inapp");
+  const o=$("openbr");o.hidden=false;
+  o.href=isAnd?"intent://"+LINK.replace(/^https?:\/\//,"")+"#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url="+encodeURIComponent(LINK)+";end":"x-safari-"+LINK;
+  if(isAnd)o.target="_self";
+}
+function painel(id){["pios","pand","ppc"].forEach(p=>$(p).hidden=p!==id);$("instal").hidden=false;$("instal").scrollIntoView({behavior:"smooth",block:"nearest"})}
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();evento=e});
+window.addEventListener("appinstalled",()=>{evento=null;box.hidden=true;say("Aplicativo instalado. Procure o ícone do HRN na tela inicial.")});
+$("binst").addEventListener("click",async()=>{
+  if(evento){evento.prompt();const r=await evento.userChoice.catch(()=>null);evento=null;
+    if(r&&r.outcome==="accepted")say("Instalando… o ícone do HRN vai aparecer na tela inicial.");return}
+  if(isIOS){painel("pios");$("iosnsafari").hidden=iosSafari;return}
+  painel(isAnd?"pand":"ppc");
+});
+$("bcplink").addEventListener("click",async()=>{
+  copiando=true;const ok=await copiar(LINK);copiando=false;
+  if(ok)say("Link copiado. Cole na barra de endereço do navegador.");
+  else{const l=$("linkf");l.focus();l.setSelectionRange(0,l.value.length);say("Toque e segure no link selecionado e escolha Copiar.",true)}
+});
+function rede(){$("offline").hidden=navigator.onLine}
+window.addEventListener("online",rede);window.addEventListener("offline",rede);rede();
+if("serviceWorker" in navigator&&location.protocol!=="file:"){navigator.serviceWorker.register("sw.js").catch(()=>{})}
+})();
+update();
+</script>
+</body>
+</html>
