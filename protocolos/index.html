@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Protocolos Clínicos Curae</title>
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Protocolos clínicos das enfermarias da Santa Casa de Misericórdia de Sobral.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="icon" href="./icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Protocolos Curae">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&display=swap">
+<style>
+:root{
+  color-scheme:light;
+  --ink:#1f2326; --body:#4a5156; --muted:#6d7478;
+  --brand:#a10d0f; --deep:#5a0405; --soft:#fbf3f3; --line:#e4dede;
+  --rule:linear-gradient(90deg,#590000 0 12%,#a10d0f 12% 46%,#8a0b0c 46% 71%,#5a0405 71% 86%,#8f0c0e 86%);
+  --f-disp:"Bricolage Grotesque","Trebuchet MS",sans-serif;
+  --f-body:"Atkinson Hyperlegible","Segoe UI",system-ui,-apple-system,sans-serif;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.45}
+.wrap{max-width:46rem;margin:0 auto;padding-block:26px 40px;
+  padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+.logo{display:block;width:100%;max-width:238px;height:auto}
+hr.rule{height:5px;border:0;background:var(--rule);border-radius:3px;margin:16px 0 22px}
+h1{font-family:var(--f-disp);font-size:1.72rem;line-height:1.12;letter-spacing:-.01em;margin:0 0 6px;text-wrap:balance}
+.sub{color:var(--muted);margin:0 0 4px;font-size:1rem}
+h2{font-family:var(--f-disp);font-size:1.02rem;letter-spacing:.07em;text-transform:uppercase;color:var(--brand);margin:30px 0 12px}
+a.card{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);border-left:5px solid var(--brand);
+  border-radius:14px;padding:18px 20px;margin-bottom:14px;background:#fff;transition:border-color .15s,transform .1s}
+a.card:hover,a.card:focus-visible{border-color:var(--brand);outline:none}
+a.card:active{transform:scale(.995)}
+a.card b{display:block;font-family:var(--f-disp);font-size:1.18rem;line-height:1.2;margin-bottom:3px}
+a.card span{display:block;color:var(--body);font-size:.95rem}
+a.card small{display:block;color:var(--muted);font-size:.82rem;margin-top:8px}
+.go{float:right;color:var(--brand);font-weight:700;font-size:1.3rem;line-height:1}
+.note{background:var(--soft);border-radius:12px;padding:14px 16px;font-size:.92rem;color:var(--body);margin:18px 0}
+button.pri{font:inherit;font-weight:700;font-size:1.02rem;width:100%;min-height:54px;border:0;border-radius:12px;
+  background:var(--brand);color:#fff;cursor:pointer;margin-bottom:10px}
+button.pri[disabled]{opacity:.55}
+.tabs{display:flex;gap:8px;margin:8px 0 12px;flex-wrap:wrap}
+.tabs button{font:inherit;font-size:.92rem;font-weight:700;border:1px solid var(--line);background:#fff;color:var(--body);
+  border-radius:999px;padding:9px 15px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.pan{border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.pan ol{margin:0;padding-left:1.25rem}
+.pan li{margin:9px 0;font-size:.95rem}
+kbd{font-family:ui-monospace,Menlo,monospace;background:#f3eeee;border:1px solid var(--line);border-radius:5px;padding:1px 6px;font-size:.88em}
+.ok{border:1px solid #bcd9c2;background:#eef7f0;color:#1d5b2c;border-radius:12px;padding:13px 16px;font-weight:700;font-size:.95rem}
+footer{margin-top:34px;color:var(--muted);font-size:.8rem}
+footer hr{height:4px;border:0;background:var(--rule);border-radius:2px;margin:0 0 12px}
+footer p{margin:3px 0}
+.lic{margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <img class="logo" src="./logo-sc.png" alt="Santa Casa de Misericórdia de Sobral" width="520" height="168">
+  <hr class="rule">
+  <h1>Protocolos Clínicos</h1>
+  <p class="sub">Santa Casa de Misericórdia de Sobral · Neurofísio / Curae – Cuidados Clínicos Integrados</p>
+
+  <h2>Escolha a enfermaria</h2>
+
+  <a class="card" href="./neuro.html">
+    <span class="go" aria-hidden="true">›</span>
+    <b>Clínica Médica 2</b>
+    <span>Neurologia clínica e neurocirurgia de urgência</span>
+    <small>Versão 1.2 · 1 de dezembro de 2026</small>
+  </a>
+
+  <a class="card" href="./onco.html">
+    <span class="go" aria-hidden="true">›</span>
+    <b>Oncologia e Hematologia</b>
+    <span>Oncologia clínica, oncologia cirúrgica e hematologia</span>
+    <small>Versão 1.2 · 13 de dezembro de 2026</small>
+  </a>
+
+  <p class="note">Cada enfermaria pede o seu código de acesso na primeira vez. Marcando <b>“Manter acesso neste aparelho”</b>, o código não é pedido de novo naquele aparelho.</p>
+
+  <div id="instal-box">
+    <h2>Instalar na tela inicial</h2>
+    <div id="ok-inst" class="ok" hidden>Aplicativo instalado. Ele abre pelo ícone, na tela inicial.</div>
+    <button class="pri" type="button" id="binst" hidden>Instalar o aplicativo</button>
+    <p class="sub" id="hint" style="margin:0 0 10px">Depois de instalado, abre com um toque e funciona mesmo sem internet.</p>
+    <div class="tabs" role="tablist" aria-label="Como instalar">
+      <button type="button" role="tab" id="t-and" aria-selected="false" aria-controls="p-and">Android</button>
+      <button type="button" role="tab" id="t-ios" aria-selected="false" aria-controls="p-ios">iPhone e iPad</button>
+      <button type="button" role="tab" id="t-pc" aria-selected="false" aria-controls="p-pc">Computador</button>
+    </div>
+    <div class="pan" id="p-and" role="tabpanel" aria-labelledby="t-and" hidden><ol>
+      <li>Abra este endereço no <b>Chrome</b>.</li>
+      <li>Toque em <b>Instalar o aplicativo</b> acima. Se o botão não aparecer, toque nos três pontinhos <kbd>⋮</kbd> no canto superior direito.</li>
+      <li>Toque em <b>Adicionar à tela inicial</b> e confirme em <b>Instalar</b>.</li>
+      <li>O ícone <b>Protocolos</b> aparece na tela inicial.</li>
+    </ol></div>
+    <div class="pan" id="p-ios" role="tabpanel" aria-labelledby="t-ios" hidden><ol>
+      <li>Abra este endereço no <b>Safari</b>. No iPhone, só o Safari instala na tela inicial.</li>
+      <li>Toque no botão <b>Compartilhar</b> <kbd>⬆︎</kbd>, o quadrado com a seta para cima.</li>
+      <li>Role a lista e toque em <b>Adicionar à Tela de Início</b>.</li>
+      <li>Toque em <b>Adicionar</b>. O ícone <b>Protocolos</b> aparece na tela inicial.</li>
+    </ol></div>
+    <div class="pan" id="p-pc" role="tabpanel" aria-labelledby="t-pc" hidden><ol>
+      <li><b>Chrome ou Edge:</b> clique em <b>Instalar o aplicativo</b> acima, ou no ícone de instalação <kbd>⊞</kbd> à direita da barra de endereço.</li>
+      <li>Sem o ícone: menu <kbd>⋮</kbd> → <b>Transmitir, salvar e compartilhar</b> → <b>Instalar página como aplicativo</b>.</li>
+      <li>O aplicativo passa a abrir em janela própria, com atalho na área de trabalho.</li>
+    </ol></div>
+  </div>
+
+  <footer>
+    <hr>
+    <p><b>Santa Casa de Misericórdia de Sobral</b> · Entidade Filantrópica</p>
+    <p>Rua Antônio Crisóstomo de Melo, nº 919 · Centro · CEP 62010-550 · Sobral – Ceará · Telefone (88) 3112-0400</p>
+    <p class="lic">© 2026 Neurofísio / Curae – Cuidados Clínicos Integrados. Todos os direitos reservados. Material de uso restrito a profissionais autorizados pela Curae. É proibido copiar, reproduzir, distribuir ou publicar este conteúdo, no todo ou em parte, sem autorização expressa do autor.</p>
+  </footer>
+</div>
+<script>
+(function(){
+  var standalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+  var isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var isAndroid = /Android/.test(navigator.userAgent);
+  var btn = document.getElementById('binst'), okb = document.getElementById('ok-inst'), hint = document.getElementById('hint');
+  var deferred = null;
+
+  var tabs = [['t-and','p-and'],['t-ios','p-ios'],['t-pc','p-pc']];
+  function show(id){
+    tabs.forEach(function(p){
+      var sel = p[0] === id;
+      document.getElementById(p[0]).setAttribute('aria-selected', sel ? 'true' : 'false');
+      document.getElementById(p[1]).hidden = !sel;
+    });
+  }
+  tabs.forEach(function(p){ document.getElementById(p[0]).addEventListener('click', function(){ show(p[0]); }); });
+  show(isIOS ? 't-ios' : (isAndroid ? 't-and' : 't-pc'));
+
+  if (standalone) { okb.hidden = false; hint.hidden = true; }
+
+  window.addEventListener('beforeinstallprompt', function(e){
+    e.preventDefault(); deferred = e;
+    if (!standalone) btn.hidden = false;
+  });
+  btn.addEventListener('click', function(){
+    if (!deferred) return;
+    btn.disabled = true;
+    deferred.prompt();
+    deferred.userChoice.then(function(c){
+      deferred = null; btn.hidden = true; btn.disabled = false;
+      if (c && c.outcome === 'accepted') { okb.hidden = false; hint.hidden = true; }
+    });
+  });
+  window.addEventListener('appinstalled', function(){ btn.hidden = true; okb.hidden = false; hint.hidden = true; });
+
+  if ('serviceWorker' in navigator) { navigator.serviceWorker.register('./sw.js').catch(function(){}); }
+})();
+</script>
+</body>
+</html>
